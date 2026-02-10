@@ -1,0 +1,38 @@
+@import url(https://fonts.googleapis.com/css?family=Jersey+10:regular);
+
+body {
+    font-family: 'Jersey 10', sans-serif;
+    margin: 20px;
+    background-color: #E8E8E8;
+    /* justify-content: center;
+    display: flex; */
+}
+
+/* .centered {
+    width: 300px;
+    height: 200px;
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+} */
+
+button.retro {
+    font-family: 'Jersey 10', sans-serif;
+    background-color: #D7D6CB;
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    border: solid 0.125rem #121212;
+    box-shadow: 0.25rem 0.25rem #121212;
+    cursor: pointer;
+    transition: translate 200ms,
+        box-shadow 200ms;
+    margin: 5px;
+    width: 22%;
+    height: 60px;
+}
+
+.retro:active {
+    translate: 0.125rem 0.125rem;
+    box-shadow: 
+        0.125rem 0.125rem #121212;
+}
